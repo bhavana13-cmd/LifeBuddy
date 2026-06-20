@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.venv/
+cbt-rag-service/.venv/
+__pycache__/
+cbt-rag-service/__pycache__/
+
+# Build output
+dist/
+build/
+
+# Local databases
+*.db
+cbt-rag-service/lifebuddy.db
+cbt-rag-service/daily_serenity.db
+cbt-rag-service/chroma_store/
+
+# Environment secrets (API Keys)
+.env
+cbt-rag-service/.env
+
+# System / logs
+.DS_Store
+*.log
+cbt-rag-service/*.log
