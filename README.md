@@ -1,4 +1,14 @@
 
+---
+title: LifeBuddy
+emoji: 🌿
+colorFrom: green
+colorTo: teal
+sdk: docker
+app_port: 8080
+pinned: false
+---
+
 ## Run Locally
 
 **Prerequisites:**  Node.js
