@@ -1,25 +1,35 @@
-# Dependencies
+# Dependencies & Virtual Environments
 node_modules/
+dist/
+build/
 .venv/
 cbt-rag-service/.venv/
 __pycache__/
 cbt-rag-service/__pycache__/
+*.pyc
 
-# Build output
-dist/
-build/
-
-# Local databases
+# Local Databases & Vector Stores
 *.db
 cbt-rag-service/lifebuddy.db
 cbt-rag-service/daily_serenity.db
 cbt-rag-service/chroma_store/
 
-# Environment secrets (API Keys)
+# Secrets & Environment Configurations
 .env
+.env.*
 cbt-rag-service/.env
+cbt-rag-service/.env.*
 
-# System / logs
+# IDEs & System Files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
 .DS_Store
+Thumbs.db
 *.log
 cbt-rag-service/*.log
+
